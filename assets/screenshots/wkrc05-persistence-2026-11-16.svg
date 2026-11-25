@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#101820"/>
+<g font-family="Arial,sans-serif">
+<text x="80" y="92" font-size="22" letter-spacing="3" fill="#a6dbac">WK-RC05 / PUBLIC FORK EXTENSION</text>
+<text x="80" y="177" font-size="52" fill="#f2f5f0">Keep the useful signals.</text>
+<text x="80" y="227" font-size="24" fill="#a5b5bf">A small set of SD-card records supports the scan and its outputs.</text>
+<rect x="80" y="290" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="108" y="335" font-size="27" fill="#a6dbac">Input / Selected IR file</text>
+<text x="108" y="375" font-size="23" fill="#e0e7eb">The scan indexes the available signal names.</text>
+<text x="108" y="407" font-size="23" fill="#e0e7eb">Use the same database when resuming.</text>
+<rect x="730" y="290" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="758" y="335" font-size="27" fill="#a6dbac">Checkpoint / Progress</text>
+<text x="758" y="375" font-size="23" fill="#e0e7eb">Next index, signal count, marked IDs and labels.</text>
+<text x="758" y="407" font-size="23" fill="#e0e7eb">Written periodically, on marks and on exit.</text>
+<rect x="80" y="495" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="108" y="540" font-size="27" fill="#a6dbac">Output / Effect list</text>
+<text x="108" y="580" font-size="23" fill="#e0e7eb">A CSV pairs signal identifiers with effect labels.</text>
+<text x="108" y="612" font-size="23" fill="#e0e7eb">Labels reflect the operator’s observations.</text>
+<rect x="730" y="495" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="758" y="540" font-size="27" fill="#a6dbac">Output / Flipper remote</text>
+<text x="758" y="580" font-size="23" fill="#e0e7eb">Marked signals become a standard IR file.</text>
+<text x="758" y="612" font-size="23" fill="#e0e7eb">Hardware behavior still needs real testing.</text>
+<text x="80" y="765" font-size="23" fill="#a5b5bf">Resume checks signal count, not file identity. This remains a prototype limit.</text>
+<path d="M80 805H1360" stroke="#385163"/>
+<text x="80" y="850" font-size="20" letter-spacing="2" fill="#a6dbac">EXPLANATORY DIAGRAM / NOT A DEVICE SCREENSHOT / 16 NOV 2026</text>
+</g></svg>

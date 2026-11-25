@@ -18,6 +18,7 @@ for(const p of projects){
   assert(m.kind&&m.caption&&/^\d{4}-\d{2}-\d{2}$/.test(m.capturedAt),`${p.id}: missing provenance`);
   assert(m.capturedAt<=today,`${p.id}: future image date`);images++;
  }
+ if(p.sourceUrl){assert(p.repositories.some(r=>p.sourceUrl.startsWith('https://github.com/DevilishDagon/'+r+'/')),`${p.id}: source URL must match a represented GitHub repository`);}
  if(p.link){assert(p.link.startsWith('https://'));assert(!p.link.includes('chatgpt.site'),'Use verified custom/public project URLs');}
 }
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8');

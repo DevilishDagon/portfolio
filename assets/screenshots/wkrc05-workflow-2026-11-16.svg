@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#101820"/>
+<g font-family="Arial,sans-serif">
+<text x="80" y="92" font-size="22" letter-spacing="3" fill="#a6dbac">WK-RC05 / PUBLIC FORK EXTENSION</text>
+<text x="80" y="177" font-size="52" fill="#f2f5f0">Scan. Observe. Review.</text>
+<text x="80" y="227" font-size="24" fill="#a5b5bf">The human identifies the response; the app organizes the trials.</text>
+<rect x="80" y="290" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="108" y="335" font-size="27" fill="#a6dbac">01 / Choose a database</text>
+<text x="108" y="375" font-size="23" fill="#e0e7eb">Read parsed or raw signals from an IR file.</text>
+<text x="108" y="407" font-size="23" fill="#e0e7eb">The contribution builds on the upstream trainer.</text>
+<rect x="730" y="290" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="758" y="335" font-size="27" fill="#a6dbac">02 / Run the timed scan</text>
+<text x="758" y="375" font-size="23" fill="#e0e7eb">Advance at three-second intervals.</text>
+<text x="758" y="407" font-size="23" fill="#e0e7eb">Pause, resume or retransmit the last signal.</text>
+<rect x="80" y="495" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="108" y="540" font-size="27" fill="#a6dbac">03 / Mark what responds</text>
+<text x="108" y="580" font-size="23" fill="#e0e7eb">Press OK after observing a device reaction.</text>
+<text x="108" y="612" font-size="23" fill="#e0e7eb">The app records the last attempted signal.</text>
+<rect x="730" y="495" width="610" height="165" rx="12" fill="#1b2a35" stroke="#385163"/>
+<text x="758" y="540" font-size="27" fill="#a6dbac">04 / Review and export</text>
+<text x="758" y="580" font-size="23" fill="#e0e7eb">Label marked signals and try them again.</text>
+<text x="758" y="612" font-size="23" fill="#e0e7eb">Export a CSV and reusable IR remote.</text>
+<text x="80" y="765" font-size="23" fill="#a5b5bf">Source behavior only. No automatic response sensing or device verification.</text>
+<path d="M80 805H1360" stroke="#385163"/>
+<text x="80" y="850" font-size="20" letter-spacing="2" fill="#a6dbac">EXPLANATORY DIAGRAM / NOT A DEVICE SCREENSHOT / 16 NOV 2026</text>
+</g></svg>

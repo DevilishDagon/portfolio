@@ -1,20 +1,22 @@
 # Image provenance
 
-Latest portfolio review: 2026-11-02. Image dates describe capture or creation, not deployment or physical-device verification.
+Latest portfolio review: 2026-11-25. Image dates describe capture or creation, not deployment or physical-device verification.
 
 New interface captures use public demos or isolated copies with fictional records. The XBNL copy removes employee names and internal links. Contractstudio uses fictional customers and invented tariffs. No source connectors, private accounts or hardware were changed for these captures.
 
-Metis includes source-grounded diagrams and native SwiftUI simulator test renders from 14 October 2026. The renders contain no personal records and do not verify a physical phone or current push delivery. Historical display and documentation images keep their original dates. Original campaign artwork contains geography only, not private scene text or DM notes.
+Metis includes source-grounded diagrams and native SwiftUI simulator test renders with their original capture dates listed below. The renders contain no personal records and do not verify a physical phone or current push delivery. Historical display and documentation images keep their original dates. Original campaign artwork contains geography only, not private scene text or DM notes.
 
 ## Metis
 
-Native SwiftUI renders from the 14 October 2026 simulator test run show the Me overview and layout editor without personal records. They retain their original dates and do not show the new conversation-starter behavior or verify a physical device. The architecture and workflow diagrams were created on 27 October; they are explanatory diagrams, not app screenshots.
+Me, Workshop and Today are original native SwiftUI simulator renders from 12 November 2026, checked against the test attachment manifest. They show unpaired/default or starter fixtures and are not physical-phone captures. The retained Customize Me render keeps its 14 October date; the explanatory diagrams keep their 27 October creation dates. No retired World view is presented as current.
 
 | File | Type | Captured / created | Caption |
 | --- | --- | --- | --- |
-| [metis-current.svg](assets/screenshots/metis-current.svg) | Architecture diagram | 2026-10-27 | Current native app areas and the supporting service. Diagram, not an app screenshot. |
+| [metis-me-native-2026-11-12.png](assets/screenshots/metis-me-native-2026-11-12.png) | Native UI test render | 2026-11-12 | Me overview from the 12 November simulator suite: Workshop is available and personal data is unavailable in the unpaired fixture. |
+| [metis-workshop-native-2026-11-12.png](assets/screenshots/metis-workshop-native-2026-11-12.png) | Native UI test render | 2026-11-12 | Workshop with the two labelled starter experiments in a native simulator fixture. No live generated or personal content. |
+| [metis-today-native-2026-11-12.png](assets/screenshots/metis-today-native-2026-11-12.png) | Native UI test render | 2026-11-12 | Today in an unpaired simulator fixture, showing stale-data and unavailable-selection states rather than personal records. |
+| [metis-current.svg](assets/screenshots/metis-current.svg) | Architecture diagram | 2026-10-27 | Core native app areas and the supporting service, diagrammed 27 October. Diagram, not an app screenshot. |
 | [metis-actions.svg](assets/screenshots/metis-actions.svg) | Workflow diagram | 2026-10-27 | A proposed change passes through review, durable receipts and a guarded result. Diagram, not an app screenshot. |
-| [metis-me-native-2026-10-14.png](assets/screenshots/metis-me-native-2026-10-14.png) | Native UI test render | 2026-10-14 | Me overview rendered by the native SwiftUI test suite with an unpaired app and unavailable personal data. Historical simulator test render, not a physical-device capture. |
 | [metis-customize-native-2026-10-14.png](assets/screenshots/metis-customize-native-2026-10-14.png) | Native UI test render | 2026-10-14 | Customize Me rendered by the native SwiftUI test suite with default layout settings. Historical simulator test render; no personal records are shown. |
 
 ## Mnemosyne · The Long Way Home
@@ -28,22 +30,32 @@ Original campaign railway artwork plus a public-safe architecture diagram. No pr
 
 ## XBNL Performance Dashboard
 
-The maintenance and report-finder captures retain their 27 October 2026 dates. The lead-time view was captured on 2 November from the local frontend containing the 29 October changes. All captures use isolated fictional fixtures; employee names and internal links are removed from the capture copy. No live customer or sales data is included.
+The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available.
 
 | File | Type | Captured / created | Caption |
 | --- | --- | --- | --- |
-| [xbnl-current-1.jpg](assets/screenshots/xbnl-current-1.jpg) | Application screenshot | 2026-10-27 | Current maintenance interface with fictional totals and no live connectors. |
-| [xbnl-current-2.jpg](assets/screenshots/xbnl-current-2.jpg) | Application screenshot | 2026-10-27 | Current report finder across 32 reports; isolated capture with no company records. |
+| [xbnl-current-1.jpg](assets/screenshots/xbnl-current-1.jpg) | Application screenshot | 2026-10-27 | Maintenance interface captured 27 October with fictional totals and no live connectors. |
+| [xbnl-current-2.jpg](assets/screenshots/xbnl-current-2.jpg) | Application screenshot | 2026-10-27 | Report finder captured 27 October; isolated fictional fixture representing the report set at that date. |
 | [xbnl-lead-times-2026-11-02.jpg](assets/screenshots/xbnl-lead-times-2026-11-02.jpg) | Application screenshot | 2026-11-02 | Project lead-time report from the 29 October frontend, captured locally with fictional project dates and totals. No source accounts or live records are connected. |
 
-## SheetParcel
+## SheetParcel · Price Sheets
 
-Screenshots captured from sheetparcel.com and its working demo on 27 October 2026. The demo uses bundled fictional example rows. Product imagery is from the actual application.
+Original 4 November 2026 assets: the working public demo with fictional separate-list data, a rendered sample photo order sheet, and a saved fillable PDF example. PDF previews are document output, not application or device screenshots. These retained captures keep their original dates.
 
 | File | Type | Captured / created | Caption |
 | --- | --- | --- | --- |
-| [sheetparcel-current-1.jpg](assets/screenshots/sheetparcel-current-1.jpg) | Live website screenshot | 2026-10-27 | Current sheetparcel.com storefront. |
-| [sheetparcel-current-2.jpg](assets/screenshots/sheetparcel-current-2.jpg) | Application screenshot | 2026-10-27 | The working public demo with its three fictional example customers. |
+| [sheetparcel-catalog-demo-2026-11-04.png](assets/screenshots/sheetparcel-catalog-demo-2026-11-04.png) | Application screenshot | 2026-11-04 | Public demo showing the separate product/customer-list workflow with bundled fictional records. |
+| [sheetparcel-photo-order-2026-11-04.png](assets/screenshots/sheetparcel-photo-order-2026-11-04.png) | PDF output preview | 2026-11-04 | Original rendered example PDF with fictional supplier, product artwork, net prices and printable quantity boxes. |
+| [sheetparcel-fillable-order-2026-11-04.png](assets/screenshots/sheetparcel-fillable-order-2026-11-04.png) | PDF output preview | 2026-11-04 | Retained saved-PDF example with typed quantities 12 and 24. This is document output, not an ordering service. |
+
+## SheetParcel · Collect
+
+Original assets dated 4 November 2026. The landing-page screenshot contains a deliberately illustrative fictional client checklist. The launch graphic incorporates that same website capture and is labelled promotional artwork. Neither image is a capture of a live customer workspace.
+
+| File | Type | Captured / created | Caption |
+| --- | --- | --- | --- |
+| [sheetparcel-collect-website-2026-11-04.png](assets/screenshots/sheetparcel-collect-website-2026-11-04.png) | Website screenshot | 2026-11-04 | Public Collect landing page; the checklist inside the page is an illustrative fictional example. |
+| [sheetparcel-collect-launch-2026-11-04.jpg](assets/screenshots/sheetparcel-collect-launch-2026-11-04.jpg) | Original launch artwork | 2026-11-04 | Original promotional graphic incorporating the public landing-page capture. Artwork, not a client-workspace screenshot. |
 
 ## Contractstudio
 
@@ -71,6 +83,24 @@ Historical firmware-rendered previews from 30 September 2026, reviewed for this 
 | --- | --- | --- | --- |
 | [pico-display-1.png](assets/screenshots/pico-display-1.png) | Firmware preview | 2026-09-30 | Firmware-rendered preview · not a device photograph |
 | [pico-display-2.png](assets/screenshots/pico-display-2.png) | Firmware preview | 2026-09-30 | Firmware-rendered preview · not a device photograph |
+
+## Pico Living World · Lite
+
+Offscreen renders made 9 November 2026 from the original 2.4.1 Lite firmware and a fresh seed-42 world, at ticks 500 and 1600. Native 128 × 64 output is enlarged with nearest-neighbour sampling. No personal saved world, account or physical device was used.
+
+| File | Type | Captured / created | Caption |
+| --- | --- | --- | --- |
+| [pico-living-world-500-2026-11-09.png](assets/screenshots/pico-living-world-500-2026-11-09.png) | Firmware render | 2026-11-09 | Seed-42 world at tick 500, rendered by the 2.4.1 Lite drawing code. Not a device photograph. |
+| [pico-living-world-1600-2026-11-09.png](assets/screenshots/pico-living-world-1600-2026-11-09.png) | Firmware render | 2026-11-09 | The same seeded world at tick 1600 with the firmware camera and movement renderer. Not a hardware timing test. |
+
+## WK-RC05 Auto Trainer
+
+Source-grounded explanatory diagrams created 16 November 2026 for the public WK-RC05 branch. These are not Flipper UI screenshots, firmware renders or device photographs. No appliance was operated and no successful transmission is implied.
+
+| File | Type | Captured / created | Caption |
+| --- | --- | --- | --- |
+| [wkrc05-workflow-2026-11-16.svg](assets/screenshots/wkrc05-workflow-2026-11-16.svg) | Workflow diagram | 2026-11-16 | Selected IR database → timed scan → human response marking → review and export. Diagram, not a device screen. |
+| [wkrc05-persistence-2026-11-16.svg](assets/screenshots/wkrc05-persistence-2026-11-16.svg) | Persistence diagram | 2026-11-16 | Progress and output files, with the same-database resume limitation. Diagram, not captured hardware. |
 
 ## Hades Remote
 
