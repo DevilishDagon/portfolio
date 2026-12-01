@@ -206,14 +206,16 @@
       "Separate scheduled and actual project lead times with independent coverage",
       "Monthly project workload with explicit reconstructed-history and valuation rules",
       "Restwork report values counted once, with missing-value coverage",
-      "Admin-only local workbook intake for synced or manually downloaded Teams files"
+      "Admin-only local workbook intake for synced or manually downloaded Teams files",
+      "Report rotation with a phone queue availability view"
     ],
     "capture": "Application screenshot",
     "link": null,
     "images": [
       "assets/screenshots/xbnl-current-1.jpg",
       "assets/screenshots/xbnl-current-2.jpg",
-      "assets/screenshots/xbnl-lead-times-2026-11-02.jpg"
+      "assets/screenshots/xbnl-lead-times-2026-11-02.jpg",
+      "assets/screenshots/xbnl-availability-2026-12-01.jpg"
     ],
     "featured": true,
     "caseStudy": [
@@ -244,10 +246,14 @@
       {
         "title": "Values and workbook boundaries",
         "text": "Restwork can show linked whole-report values, counting each report once across open and completed-only groups. These values are not task-specific costs or confirmed revenue, and missing amounts make the affected aggregate unavailable. A separate admin-only intake panel reads an explicitly selected local workbook, including a OneDrive-synced copy, or accepts a manual download. It retains a private copy for later mapping and stops rereads after errors. This does not establish direct Teams cloud access or a completed KPI importer. The retained fictional-data screenshots predate these new views; no production records or connector sessions were used to refresh this portfolio."
+      },
+      {
+        "title": "Keeping the current report during a call",
+        "text": "A shared display can rotate through selected reports. When a selected colleague appears busy or on a call in the queue data, the availability view shows who else can take a call. It counts each available person once across reporting queues. Stale queues carry a freshness notice. The display waits for distinct fresh readings before it clears an interruption, then resumes the report that was on screen. Detection depends on the status changes the phone system exposes."
       }
     ],
-    "mediaNote": "The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available.",
-    "reviewedAt": "2026-11-16",
+    "mediaNote": "The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available. The December availability capture uses an isolated fixture with fictional queues and no service connection.",
+    "reviewedAt": "2026-12-01",
     "media": [
       {
         "src": "assets/screenshots/xbnl-current-1.jpg",
@@ -266,6 +272,12 @@
         "kind": "Application screenshot",
         "caption": "Project lead-time report from the 29 October frontend, captured locally with fictional project dates and totals. No source accounts or live records are connected.",
         "capturedAt": "2026-11-02"
+      },
+      {
+        "src": "assets/screenshots/xbnl-availability-2026-12-01.jpg",
+        "kind": "Application screenshot",
+        "caption": "Queue availability rendered from the dashboard interface on 1 December with two fictional queues and four example agents.",
+        "capturedAt": "2026-12-01"
       }
     ]
   },

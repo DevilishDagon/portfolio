@@ -4,7 +4,7 @@ DevilishDagon is an alias I use for privacy reasons.
 
 **[Explore the portfolio](https://devilishdagon.github.io/portfolio/)** · [GitHub profile](https://github.com/DevilishDagon)
 
-36 projects, including 10 detailed case studies. The directory covers 24 GitHub repositories plus local projects. Private application source stays private. Latest substantive source review: 2026-11-25.
+36 projects, including 10 detailed case studies. The directory covers 24 GitHub repositories plus local projects. Private application source stays private. Latest substantive source review: 2026-12-01.
 
 Every gallery image has a type, date and caption. Real screenshots, fictional-data demonstrations, original artwork, diagrams and retained documentation previews are distinguished. See [image provenance](CAPTURES.md).
 
@@ -153,7 +153,7 @@ A private Xylem dashboard spanning ten business sectors, with source-backed main
 
 **Type:** Private operational dashboard · **Technologies:** JavaScript, Cloudflare Workers, D1 / SQLite, XDM, Archie
 
-Source reviewed: 2026-11-16.
+Source reviewed: 2026-12-01.
 
 ### The problem
 
@@ -183,6 +183,10 @@ The current project workflow separates scheduled lead time from actual delivery 
 
 Restwork can show linked whole-report values, counting each report once across open and completed-only groups. These values are not task-specific costs or confirmed revenue, and missing amounts make the affected aggregate unavailable. A separate admin-only intake panel reads an explicitly selected local workbook, including a OneDrive-synced copy, or accepts a manual download. It retains a private copy for later mapping and stops rereads after errors. This does not establish direct Teams cloud access or a completed KPI importer. The retained fictional-data screenshots predate these new views; no production records or connector sessions were used to refresh this portfolio.
 
+### Keeping the current report during a call
+
+A shared display can rotate through selected reports. When a selected colleague appears busy or on a call in the queue data, the availability view shows who else can take a call. It counts each available person once across reporting queues. Stale queues carry a freshness notice. The display waits for distinct fresh readings before it clears an interruption, then resumes the report that was on screen. Detection depends on the status changes the phone system exposes.
+
 **Capabilities**
 
 - Ten sectors with report tabs and a keyboard-accessible finder
@@ -197,10 +201,11 @@ Restwork can show linked whole-report values, counting each report once across o
 - Monthly project workload with explicit reconstructed-history and valuation rules
 - Restwork report values counted once, with missing-value coverage
 - Admin-only local workbook intake for synced or manually downloaded Teams files
+- Report rotation with a phone queue availability view
 
 [Open project details](https://devilishdagon.github.io/portfolio/#project=kpi-dashboard)
 
-The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available.
+The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available. The December availability capture uses an isolated fixture with fictional queues and no service connection.
 
 ![XBNL Performance Dashboard: Maintenance interface captured 27 October with fictional totals and no live connectors.](assets/screenshots/xbnl-current-1.jpg)
 
@@ -213,6 +218,10 @@ The maintenance and report-finder captures retain their 27 October 2026 dates; t
 ![XBNL Performance Dashboard: Project lead-time report from the 29 October frontend, captured locally with fictional project dates and totals. No source accounts or live records are connected.](assets/screenshots/xbnl-lead-times-2026-11-02.jpg)
 
 *Application screenshot · 2026-11-02. Project lead-time report from the 29 October frontend, captured locally with fictional project dates and totals. No source accounts or live records are connected.*
+
+![XBNL Performance Dashboard: Queue availability rendered from the dashboard interface on 1 December with two fictional queues and four example agents.](assets/screenshots/xbnl-availability-2026-12-01.jpg)
+
+*Application screenshot · 2026-12-01. Queue availability rendered from the dashboard interface on 1 December with two fictional queues and four example agents.*
 
 ## SheetParcel · Price Sheets
 

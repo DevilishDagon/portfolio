@@ -1,6 +1,6 @@
 # Image provenance
 
-Latest portfolio review: 2026-11-25. Image dates describe capture or creation, not deployment or physical-device verification.
+Latest portfolio review: 2026-12-01. Image dates describe capture or creation, not deployment or physical-device verification.
 
 New interface captures use public demos or isolated copies with fictional records. The XBNL copy removes employee names and internal links. Contractstudio uses fictional customers and invented tariffs. No source connectors, private accounts or hardware were changed for these captures.
 
@@ -30,13 +30,14 @@ Original campaign railway artwork plus a public-safe architecture diagram. No pr
 
 ## XBNL Performance Dashboard
 
-The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available.
+The maintenance and report-finder captures retain their 27 October 2026 dates; the lead-time view retains 2 November. All use isolated fictional fixtures with employee names and internal links removed. They illustrate the earlier reporting interface and do not show the November OPC, linked-value or Teams-intake views. Current screenshots of those newer views are not yet available. The December availability capture uses an isolated fixture with fictional queues and no service connection.
 
 | File | Type | Captured / created | Caption |
 | --- | --- | --- | --- |
 | [xbnl-current-1.jpg](assets/screenshots/xbnl-current-1.jpg) | Application screenshot | 2026-10-27 | Maintenance interface captured 27 October with fictional totals and no live connectors. |
 | [xbnl-current-2.jpg](assets/screenshots/xbnl-current-2.jpg) | Application screenshot | 2026-10-27 | Report finder captured 27 October; isolated fictional fixture representing the report set at that date. |
 | [xbnl-lead-times-2026-11-02.jpg](assets/screenshots/xbnl-lead-times-2026-11-02.jpg) | Application screenshot | 2026-11-02 | Project lead-time report from the 29 October frontend, captured locally with fictional project dates and totals. No source accounts or live records are connected. |
+| [xbnl-availability-2026-12-01.jpg](assets/screenshots/xbnl-availability-2026-12-01.jpg) | Application screenshot | 2026-12-01 | Queue availability rendered from the dashboard interface on 1 December with two fictional queues and four example agents. |
 
 ## SheetParcel · Price Sheets
 
